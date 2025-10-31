@@ -1,0 +1,8 @@
+jupyter
+ipywidgets
+boto3
+strands-agents
+strands-agents-tools
+ddgs
+mcp
+uv
